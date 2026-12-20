@@ -1,0 +1,83 @@
+/* Rows ported from the prototype product-page.css (.pdp-ingredient-list, .pdp-ing-row) and the drawer body
+   (.pdp-detail-notice, .pdp-spec-row). Colours marked "contrast" are the nearest shade reaching 4.6:1. */
+.intro {
+  margin: 0 0 12px;
+  color: #6e655f;
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+.list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.item {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  width: 100%;
+  padding: 14px 0;
+  border: 0;
+  border-bottom: 1px solid #eee4dd;
+  background: none;
+  color: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+
+.item:hover .name {
+  text-decoration: underline;
+}
+
+.dot {
+  width: 28px;
+  color: #978c83; /* neutral: the prototype colours this dot by a fictional safety tone */
+  font-size: 13px;
+  text-align: center;
+}
+
+.name {
+  display: block;
+  font-size: 15px;
+}
+
+.role {
+  display: block;
+  color: #7a6f68; /* contrast: prototype #857971 */
+  font-size: 12px;
+}
+
+.more {
+  margin-left: auto;
+  color: #7a6f68;
+  font-size: 18px;
+}
+
+.notice {
+  margin: 13px 0;
+  padding: 12px;
+  border-radius: 8px;
+  background: #f6efe9;
+  color: #5f7064; /* contrast: prototype #6f8274 */
+}
+
+.heading {
+  margin: 24px 0 10px;
+  color: #302c29;
+  font: 600 16px var(--font-sans);
+}
+
+.spec {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 10px 0;
+  border-bottom: 1px solid #e8e0d9;
+  color: #302c29;
+}
+
+.spec span {
+  color: #6e625b;
+}

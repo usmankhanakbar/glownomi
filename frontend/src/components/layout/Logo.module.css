@@ -1,0 +1,5 @@
+/* Width comes from the header and footer; the height follows the 1640×520 ratio. */
+.image {
+  display: block;
+  height: auto;
+}

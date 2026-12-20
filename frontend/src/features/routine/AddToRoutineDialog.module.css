@@ -1,0 +1,132 @@
+/* The prototype product-page routine dialog body (.routine-pick, .routine-fit, .routine-footer). */
+.body {
+  display: grid;
+}
+
+.label {
+  margin-bottom: 10px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.body select {
+  height: 43px;
+  padding: 0 15px;
+  border: 1px solid #d9cfc7;
+  border-radius: 8px;
+  background: #fff;
+  color: inherit;
+  font: 600 13px var(--font-sans);
+}
+
+.segments {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  margin: 16px 0 26px;
+  padding: 4px;
+  border-radius: 12px;
+  background: #f2efec;
+}
+
+.segment {
+  position: relative;
+  cursor: pointer;
+}
+
+.segment input {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  opacity: 0;
+}
+
+.segment span {
+  display: block;
+  padding: 14px;
+  border-radius: 9px;
+  color: #6b6058;
+  text-align: center;
+}
+
+.segment input:checked + span {
+  background: #fff;
+  box-shadow: 0 1px 5px #0002;
+  color: #302c29;
+}
+
+.segment input:focus-visible + span {
+  outline: 3px solid var(--color-focus);
+  outline-offset: -3px;
+}
+
+.fit {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  padding: 22px 24px;
+  border-radius: 14px;
+  background: #f5f1ed;
+}
+
+.fit > span {
+  color: #b7867b;
+  font-size: 24px;
+}
+
+.fit b {
+  display: block;
+  font-size: 15px;
+}
+
+.fit small {
+  display: block;
+  margin-top: 6px;
+  color: #6f645c;
+  font-size: 13px;
+}
+
+.fit em {
+  margin-left: auto;
+  color: #8a6763;
+  font-size: 10px;
+  font-style: normal;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-top: 26px;
+}
+
+.footer b {
+  display: block;
+  font-size: 15px;
+}
+
+.footer small {
+  display: block;
+  margin-top: 4px;
+  color: #6f645c;
+  font-size: 12px;
+}
+
+.add {
+  padding: 15px 22px;
+  border: 0;
+  background: #3a3932;
+  color: #fff;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.status {
+  min-height: 18px;
+  margin: 10px 0 0;
+  color: #6c615a;
+  font-size: 12px;
+}

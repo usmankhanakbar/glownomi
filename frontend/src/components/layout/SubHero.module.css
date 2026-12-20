@@ -1,0 +1,59 @@
+/* Ported from the prototype style.css (.subhero, body[data-flow-page] .subhero, .eyebrow). */
+.subhero {
+  padding: 75px 8%;
+  background: #edf1e9 right center / cover no-repeat;
+  color: var(--gn-ink, #29493d);
+}
+
+.eyebrow {
+  margin: 0;
+  color: #8e6d65; /* contrast: prototype #9d7870 */
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+.subhero h1 {
+  max-width: 600px;
+  margin: 20px 0;
+  font: 500 48px / 1.08 var(--font-serif);
+  letter-spacing: -1.6px;
+  overflow-wrap: anywhere;
+}
+
+.lede {
+  margin: 15px 0;
+  color: #5e7367;
+}
+
+.skinTools {
+  background-image:
+    linear-gradient(90deg, rgba(253, 251, 247, 0.95), rgba(253, 251, 247, 0.75) 38%, rgba(253, 251, 247, 0.04) 75%),
+    url("/images/banner-skin-tools.webp");
+}
+
+.contact {
+  background-image:
+    linear-gradient(90deg, rgba(253, 251, 247, 0.97), rgba(253, 251, 247, 0.83) 40%, rgba(253, 251, 247, 0.1) 80%),
+    url("/images/banner-skin-tools.webp");
+}
+
+@media (max-width: 700px) {
+  .subhero {
+    padding: 50px 7%;
+    background-position: 65% center;
+  }
+
+  .subhero h1 {
+    font-size: 38px;
+  }
+}
+
+/* After the media query on purpose: in the prototype, About keeps this crop on phones too. */
+.about {
+  background-image:
+    linear-gradient(90deg, rgba(253, 251, 247, 0.97), rgba(253, 251, 247, 0.78) 42%, rgba(253, 251, 247, 0.05) 80%),
+    url("/images/beauty-campaign.webp");
+  background-position: center 36%;
+}

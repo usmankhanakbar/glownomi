@@ -1,0 +1,278 @@
+/* Shared layout for the account, information, tool and Premium preview pages. */
+.page {
+  display: grid;
+  gap: var(--space-6);
+  padding: var(--space-8) var(--page-inline) var(--space-12);
+}
+
+.header {
+  display: grid;
+  gap: var(--space-3);
+}
+
+.header p {
+  margin: 0;
+}
+
+.eyebrow {
+  color: var(--color-text-muted);
+  font-size: var(--text-sm);
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.title {
+  margin: 0;
+  font-size: var(--text-display);
+  overflow-wrap: anywhere;
+}
+
+.lede {
+  max-width: 65ch;
+  font-size: var(--text-lg);
+}
+
+.stack {
+  display: grid;
+  gap: var(--space-4);
+  min-width: 0;
+}
+
+.panel {
+  display: grid;
+  gap: var(--space-4);
+  min-width: 0;
+  padding: var(--space-4);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  background: var(--color-surface);
+  overflow-wrap: anywhere;
+}
+
+.panel > * {
+  margin: 0;
+}
+
+.panelTitle {
+  margin: 0;
+  font-size: 1.375rem;
+}
+
+.small {
+  margin: 0;
+  color: var(--color-text-muted);
+  font-size: var(--text-sm);
+}
+
+/* States plainly that a flow is a demo: nothing is created, sent, stored or charged. */
+.notice {
+  margin: 0;
+  padding: var(--space-3) var(--space-4);
+  border: 1px dashed var(--color-accent);
+  border-radius: var(--radius-sm);
+  background: var(--color-surface);
+}
+
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-2) var(--space-3);
+}
+
+.form {
+  display: grid;
+  gap: var(--space-4);
+  max-width: 34rem;
+}
+
+.field {
+  display: grid;
+  gap: var(--space-1);
+  min-width: 0;
+}
+
+.field label {
+  font-weight: 600;
+}
+
+.field select,
+.field textarea {
+  width: 100%;
+  min-height: var(--tap-target);
+  padding: var(--space-2);
+  border: 1px solid var(--color-text-muted);
+  border-radius: var(--radius-sm);
+  background: var(--color-surface);
+  color: inherit;
+  font: inherit;
+}
+
+.field [aria-invalid="true"] {
+  border-color: var(--color-danger);
+}
+
+.fieldset {
+  display: grid;
+  gap: var(--space-2);
+  min-width: 0;
+  margin: 0;
+  padding: var(--space-3) var(--space-4);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+}
+
+.fieldset legend {
+  padding: 0 var(--space-1);
+  font-weight: 600;
+}
+
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+}
+
+.plainList {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.chip {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  min-height: var(--tap-target);
+  padding: 0 var(--space-3);
+  border: 1px solid var(--color-text-muted);
+  border-radius: var(--radius-lg);
+  background: var(--color-surface);
+  cursor: pointer;
+}
+
+.chip:has(input:checked) {
+  border-color: var(--color-text);
+  background: var(--color-subtle);
+  font-weight: 600;
+}
+
+.chip input {
+  margin: 0;
+  accent-color: var(--color-text);
+}
+
+.error {
+  margin: 0;
+  color: var(--color-danger);
+  font-size: var(--text-sm);
+  font-weight: 600;
+}
+
+.status {
+  margin: 0;
+  font-weight: 600;
+}
+
+.list {
+  margin: 0;
+  padding-left: 1.25rem;
+}
+
+/* Keeps each link at least 24px tall (WCAG 2.5.8) now that the body uses the prototype line height. */
+.list a {
+  display: inline-block;
+  min-height: 24px;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr));
+  gap: var(--space-4);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  overflow-wrap: anywhere;
+}
+
+.table caption {
+  margin-bottom: var(--space-2);
+  text-align: left;
+}
+
+.table th,
+.table td {
+  padding: var(--space-2);
+  border-bottom: 1px solid var(--color-border);
+  text-align: left;
+  vertical-align: top;
+}
+
+.buttonLink {
+  justify-self: start;
+  text-decoration: none;
+}
+
+.facts {
+  display: grid;
+  gap: var(--space-2);
+  margin: 0;
+}
+
+.facts div {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-1) var(--space-3);
+}
+
+.facts dt {
+  min-width: 11rem;
+  font-weight: 600;
+}
+
+.facts dd {
+  margin: 0;
+}
+
+/* The password input grows; its Show button stays beside it until the row is too narrow. */
+.passwordRow {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+}
+
+.passwordRow input {
+  flex: 1 1 12rem;
+  min-width: 0;
+}
+
+.meter {
+  width: 100%;
+  max-width: 20rem;
+  height: 0.75rem;
+  accent-color: var(--color-text);
+}
+
+.rules {
+  display: grid;
+  gap: var(--space-1);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  font-size: var(--text-sm);
+}
+
+.rules [data-met="true"] {
+  color: var(--color-text);
+  font-weight: 600;
+}
+
+.rules [data-met="false"] {
+  color: var(--color-text-muted);
+}

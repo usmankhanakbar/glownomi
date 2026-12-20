@@ -1,0 +1,87 @@
+/* The admin demo's frame. Panels, forms and tables come from components/layout/Page.module.css. */
+.shell {
+  display: grid;
+  gap: var(--space-4);
+  padding: var(--space-6) var(--page-inline) var(--space-12);
+}
+
+.banner {
+  margin: 0;
+  padding: var(--space-3) var(--space-4);
+  border: 2px dashed var(--color-accent);
+  border-radius: var(--radius-md);
+  background: var(--color-surface);
+}
+
+.layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--space-6);
+}
+
+@media (min-width: 60rem) {
+  .layout {
+    grid-template-columns: 13rem minmax(0, 1fr);
+    align-items: start;
+  }
+}
+
+.nav ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-1);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+@media (min-width: 60rem) {
+  .nav ul {
+    flex-direction: column;
+  }
+}
+
+.nav a {
+  display: block;
+  padding: var(--space-2) var(--space-3);
+  border-radius: var(--radius-sm);
+  text-decoration: none;
+}
+
+.nav a[aria-current="page"] {
+  background: var(--color-subtle);
+  font-weight: 700;
+}
+
+.content {
+  display: grid;
+  gap: var(--space-6);
+  min-width: 0;
+}
+
+.toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  gap: var(--space-3);
+}
+
+.toolbar > div {
+  flex: 1 1 12rem;
+}
+
+/* Wide tables keep readable columns and scroll inside this box instead of breaking words or widening the page. */
+.tableWrap {
+  overflow-x: auto;
+}
+
+.tableWrap table {
+  min-width: 40rem;
+  overflow-wrap: normal;
+}
+
+.stat {
+  display: block;
+  font-size: 2rem;
+  font-weight: 700;
+}

@@ -1,0 +1,77 @@
+@import "./tokens.css";
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+  scroll-padding-top: 100px; /* in-page links land below the sticky header, as in the prototype */
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+/* Lock page scrolling behind an open modal dialog; keeping the scrollbar's space prevents a layout jump. */
+html:has(dialog[open]) {
+  overflow: hidden;
+}
+
+/* Touch screens use overlay scrollbars; a reserved gutter there would only narrow the dialogs. */
+@media (pointer: fine) {
+  html:has(dialog[open]) {
+    scrollbar-gutter: stable;
+  }
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  min-height: 100dvh;
+  margin: 0;
+  background: var(--color-bg);
+  color: var(--color-text);
+  font-family: var(--font-sans);
+  font-size: 15px;
+}
+
+button,
+input,
+select {
+  font: inherit;
+}
+
+main {
+  flex: 1 0 auto;
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--font-serif);
+  font-weight: 500;
+  line-height: 1.15;
+  overflow-wrap: break-word;
+}
+
+a {
+  color: inherit;
+  text-underline-offset: 0.2em;
+}
+
+:focus-visible {
+  outline: 3px solid var(--color-focus);
+  outline-offset: 2px;
+}
+
+/* <main tabindex="-1"> is only focused by the skip link, so it needs no ring. */
+main:focus {
+  outline: none;
+}

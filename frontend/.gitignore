@@ -1,0 +1,41 @@
+# Ruflo local secrets and runtime data
+.env
+.env.local
+.env.*.local
+.claude-flow/data/
+.claude-flow/logs/
+.claude-flow/sessions/
+
+# Build and test output
+node_modules/
+.next/
+next-env.d.ts
+coverage/
+test-results/
+playwright-report/
+out/
+*.tsbuildinfo
+npm-debug.log*
+
+# Environment files and local deployment links
+.env*
+.vercel/
+
+# Local tooling kept on disk, not tracked
+.swarm/
+.claude-flow/
+.claude/agents/
+.claude/commands/
+.claude/skills/
+.claude/helpers/
+.claude/settings.local.json
+.claude/*.bak-*
+
+# Reference copies kept on disk, never tracked: the original handoff package and the superseded handoff folder
+/GlowNomi_Claude_Code_Handoff/
+/handoff/
+
+# Local duplicates of the prototype assets. The files the app uses are tracked under public/images/ and public/brand/;
+# the old local-assets switch is gone.
+/public/reference-assets/
+/reference-prototype/assets/

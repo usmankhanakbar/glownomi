@@ -1,0 +1,59 @@
+/* Ported from the prototype finder.css (.finder-product, .finder-product-body, .product-bottom). */
+.card {
+  height: 100%;
+  border: 1px solid #eae1da;
+  background: #fff;
+}
+
+.body {
+  padding: 22px;
+}
+
+.eyebrow {
+  margin: 0;
+  color: #8f6d66; /* contrast: prototype #9d7870 on white */
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+.name {
+  margin: 10px 0;
+  font: 500 23px var(--font-serif);
+}
+
+.summary {
+  min-height: 48px;
+  margin: 14px 0;
+  color: #746b63;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.bottom {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  gap: 10px;
+  padding-top: 16px;
+  border-top: 1px solid #eee4dc;
+  font-size: 12px;
+}
+
+.bottom b {
+  display: block;
+  font-size: 17px;
+}
+
+.link {
+  color: #774f50;
+  font-weight: 600;
+  text-decoration: underline;
+}
+
+@media (max-width: 520px) {
+  .summary {
+    min-height: 0;
+  }
+}

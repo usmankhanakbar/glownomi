@@ -1,0 +1,127 @@
+/* The Shelves panel of the prototype Save dialog (product-page.css .save-defaults, .save-create). */
+.tiles {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.tile {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+}
+
+.tile input {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  opacity: 0;
+}
+
+.icon {
+  display: grid;
+  place-items: center;
+  width: 100%;
+  height: 90px;
+  border: 1px solid #eee8e3;
+  border-radius: 12px;
+  background: #faf8f6;
+  font-size: 34px;
+}
+
+.tile input:checked + .icon {
+  border: 2px solid #3a3932;
+  background: #f3eee9;
+}
+
+.tile input:focus-visible + .icon {
+  outline: 3px solid var(--color-focus);
+  outline-offset: 2px;
+}
+
+.tile b {
+  font-size: 13px;
+}
+
+.create {
+  margin: 28px 0 12px;
+  padding-top: 20px;
+  border-top: 1px solid #eee8e3;
+}
+
+.create label {
+  display: block;
+  margin-bottom: 27px;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.createRow {
+  display: flex;
+  align-items: flex-end;
+  gap: 8px;
+}
+
+.createRow input {
+  flex: 1;
+  min-width: 0;
+  height: 42px;
+  margin-top: 6px;
+  padding: 10px;
+  border: 1px solid #e0d7d0;
+  background: #fff;
+}
+
+.createRow button {
+  width: 42px;
+  height: 48px;
+  border: 0;
+  background: #eee9e5;
+  color: #000;
+  font-size: 24px;
+  cursor: pointer;
+}
+
+.error {
+  margin: 6px 0 0;
+  color: var(--color-danger);
+  font-size: 12px;
+}
+
+.status {
+  margin: 0;
+  color: #6c615a;
+  font-size: 12px;
+}
+
+.small {
+  color: #6c615a;
+  font-size: 12px;
+}
+
+/* Prototype mobile: four smaller tiles stay in one row */
+@media (max-width: 520px) {
+  .tiles {
+    gap: 5px;
+  }
+
+  .tile {
+    gap: 8px;
+  }
+
+  .icon {
+    height: 64px;
+    font-size: 26px;
+  }
+
+  .tile b {
+    font-size: 11px;
+  }
+
+  .create {
+    margin-top: 24px;
+  }
+}

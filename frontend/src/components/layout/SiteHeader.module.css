@@ -1,0 +1,158 @@
+/* Ported from the prototype's style.css: .announcement, header, nav and .account. */
+.skipLink {
+  position: absolute;
+  top: 8px;
+  left: 8px;
+  z-index: 200;
+  display: inline-flex;
+  align-items: center;
+  min-height: var(--tap-target);
+  padding: 0 var(--space-4);
+  border-radius: var(--radius-sm);
+  background: var(--color-text);
+  color: var(--color-bg);
+  font-weight: 600;
+  transform: translateY(-200%);
+}
+
+.skipLink:focus {
+  transform: none;
+}
+
+.announcement {
+  margin: 0;
+  padding: 10px;
+  background: var(--gn-forest);
+  color: #fff;
+  font-size: 9px;
+  letter-spacing: 1.8px;
+  text-align: center;
+  text-transform: uppercase;
+}
+
+.announcement span {
+  padding: 0 14px;
+  color: #e1b5a8;
+}
+
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 5;
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  height: 76px;
+  padding: 0 5%;
+  border-bottom: 1px solid #e9e8e0;
+  background: var(--gn-paper);
+}
+
+.logoLink {
+  display: block;
+}
+
+.logo {
+  width: 155px;
+}
+
+.nav {
+  display: flex;
+  flex: 1;
+  align-items: center;
+  gap: 26px;
+}
+
+/* Inline like the prototype; spaced far enough apart to meet WCAG 2.5.8 by its spacing exception. */
+.nav > a,
+.account a {
+  font-size: 12px;
+  font-weight: 600;
+  white-space: nowrap;
+  text-decoration: none;
+}
+
+.account {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+.account .signup {
+  padding: 11px 16px;
+  border-radius: 4px;
+  background: var(--gn-ink);
+  color: #fff;
+}
+
+.account .profile {
+  color: var(--gn-forest);
+}
+
+.account .premium {
+  color: #946d3e; /* contrast: prototype #aa7d47 */
+}
+
+@media (max-width: 1100px) {
+  .header {
+    flex-wrap: wrap;
+    gap: 10px;
+    height: auto;
+    min-height: 76px;
+    padding: 14px 5%;
+  }
+
+  .nav {
+    flex-basis: 100%;
+    order: 3;
+    overflow: auto;
+    padding: 8px 0 0;
+  }
+
+  .account {
+    margin-left: auto;
+  }
+}
+
+@media (max-width: 700px) {
+  .announcement {
+    font-size: 8px;
+    letter-spacing: 1px;
+  }
+
+  .announcement span {
+    padding: 0 5px;
+  }
+
+  .logo {
+    width: 130px;
+  }
+
+  .account {
+    gap: 9px;
+  }
+
+  .account a {
+    font-size: 11px;
+  }
+
+  .account .profile {
+    font-size: 10px;
+  }
+
+  .account .premium {
+    font-size: 12px;
+  }
+
+  .account .signup {
+    padding: 9px;
+  }
+
+  .premiumWord {
+    display: none;
+  }
+
+  .nav {
+    gap: 23px;
+  }
+}

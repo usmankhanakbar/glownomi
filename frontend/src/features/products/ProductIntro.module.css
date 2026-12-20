@@ -1,0 +1,283 @@
+/* Ported from the prototype product-page.css (.pd-intro, .pd-title-row, .pd-rating, .pd-desc, .pd-meta, .pd-actions)
+   and its Save and routine dialogs. Colours marked "contrast" are the nearest shade reaching 4.6:1. */
+.eyebrow {
+  margin: 0;
+  color: #8c6966; /* contrast: prototype #9b7471 */
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+.eyebrow span {
+  padding: 0 14px;
+}
+
+.titleRow {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.titleRow h1 {
+  margin: 10px 0 12px;
+  color: #302c29;
+  font: 500 clamp(22px, 2.4vw, 34.56px) / 1.1 var(--font-serif);
+}
+
+.titleActions {
+  display: flex;
+  flex: none;
+  align-items: center;
+  gap: 14px;
+  padding-top: 18px;
+}
+
+.titleActions button {
+  padding: 0;
+  border: 0;
+  background: none;
+  color: #775355;
+  font-size: 13px;
+  font-weight: 500;
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+.shareStatus {
+  margin: 0;
+  color: #6e655f;
+  font-size: 12px;
+}
+
+.shareStatus:empty {
+  display: none;
+}
+
+.rating {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 9px;
+  margin: 0 0 17px;
+  color: #746b63;
+  font-size: 13px;
+}
+
+.stars {
+  color: #aa7773;
+  font-size: 16px;
+}
+
+.rating small {
+  color: #836d65; /* contrast: prototype #9b8177 */
+  font-size: 11px;
+}
+
+.desc {
+  max-width: 460px;
+  margin: 17px 0;
+  color: #6e655f;
+  font-size: 17px;
+  line-height: 1.7;
+}
+
+.meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin: 14px 0;
+  color: #756c65;
+  font-size: 13px;
+}
+
+.meta span + span::before {
+  content: "·";
+  margin-right: 12px;
+}
+
+.actions {
+  display: flex;
+  gap: 8px;
+  margin: 14px 0;
+}
+
+.outline {
+  padding: 11px 14px;
+  border: 1px solid #3a3932;
+  background: transparent;
+  color: #000;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.srOnly {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+/* Dialogs */
+.dialog {
+  width: 560px;
+  max-width: calc(100% - 36px);
+  max-height: calc(100dvh - 36px);
+  padding: 32px;
+  border: 0;
+  border-radius: 26px;
+  background: #fff;
+  color: #302c29;
+  box-shadow: 0 18px 65px #0002;
+}
+
+.dialog::backdrop {
+  background: #241f1d73;
+}
+
+.dialogHead {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.dialogHead h2 {
+  margin: 0;
+  font: 500 27px var(--font-serif);
+  letter-spacing: -0.5px;
+}
+
+.close {
+  padding: 1px 6px;
+  border: 0;
+  background: none;
+  color: #514943;
+  font-size: 28px;
+  line-height: 28px;
+  cursor: pointer;
+}
+
+.saveTabs {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  margin: 26px 0;
+  padding: 4px;
+  border-radius: 12px;
+  background: #f2efec;
+}
+
+.saveTab {
+  padding: 12px;
+  border: 0;
+  border-radius: 9px;
+  background: transparent;
+  color: #6b6058;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.saveTab[aria-selected="true"] {
+  background: #fff;
+  box-shadow: 0 1px 5px #0002;
+  color: #302c29;
+}
+
+.confirm {
+  display: block;
+  width: 100%;
+  margin: 20px 0 0;
+  padding: 16px;
+  border: 0;
+  border-radius: 30px;
+  background: #3a3932;
+  color: #fff;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.local {
+  margin: 12px 0 0;
+  color: #7e726b; /* contrast: prototype #82766e */
+  font-size: 12px;
+  line-height: 18px;
+  text-align: center;
+}
+
+.routineDialog {
+  width: 590px;
+  box-shadow: 0 20px 70px #203e3040;
+}
+
+.productHead {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.productHead > span {
+  display: grid;
+  flex: none;
+  place-items: center;
+  width: 52px;
+  height: 52px;
+  background: #f2ede8;
+  color: #a77f78;
+}
+
+.productHead small {
+  display: block;
+  margin: 0 0 5px;
+  color: #7e726b; /* contrast: prototype #8a7e76 */
+  font-size: 12.5px;
+}
+
+.productHead b {
+  font-size: 15px;
+}
+
+.productHead .close {
+  margin-left: auto;
+}
+
+.routineTitle {
+  margin: 28px 0;
+  font: 500 30px / 1.25 var(--font-serif);
+  letter-spacing: -0.5px;
+}
+
+.routineTitle span {
+  color: #a08f83; /* contrast: prototype #a39286, large text 3:1 */
+}
+
+@media (max-width: 700px) {
+  .dialog {
+    padding: 20px;
+  }
+
+  .routineDialog {
+    padding: 32px;
+  }
+
+  .titleRow {
+    gap: 8px;
+  }
+
+  .titleActions button {
+    font-size: 12px;
+  }
+
+  .titleActions {
+    gap: 9px;
+    padding-top: 14px;
+  }
+}
+
+/* Replaces the default tab panel padding inside the Save dialog */
+.savePanel {
+  padding: 0;
+}

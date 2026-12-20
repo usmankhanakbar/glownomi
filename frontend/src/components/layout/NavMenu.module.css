@@ -1,0 +1,174 @@
+/* Ported from the prototype's style.css (final .menu cascade) and tools-menu.css.
+   Colours marked "contrast" are the nearest shade of the prototype colour that reaches WCAG AA 4.5:1. */
+
+/* Explore's panel spans the sticky header, so its root must not be a positioning context. */
+.explore,
+.tools {
+  display: flex;
+  align-items: center;
+}
+
+.trigger {
+  display: inline-flex;
+  align-items: center;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: inherit;
+  font-size: 12px;
+  font-weight: 600;
+  white-space: pre;
+  cursor: pointer;
+}
+
+.tools .chevron {
+  display: inline-block;
+  margin-left: 3px;
+}
+
+.tools .trigger[aria-expanded="true"] .chevron {
+  transform: rotate(180deg);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .tools .chevron {
+    transition: transform 0.2s;
+  }
+}
+
+/* Explore: full-width panel under the header */
+.megaPanel {
+  position: absolute;
+  top: 75px;
+  right: 0;
+  left: 0;
+  z-index: 20;
+  width: 100%;
+  max-height: min(78vh, 760px);
+  overflow-y: auto;
+  padding: 16px max(3.5%, 28px) 18px;
+  border: 1px solid var(--gn-line);
+  background: var(--gn-paper);
+  box-shadow: 0 22px 40px #20372c20;
+}
+
+.megaPanel[hidden] {
+  display: none;
+}
+
+.megaHeading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin: 0 0 8px;
+}
+
+.megaHeading p {
+  margin: 0;
+  color: #946a62; /* contrast: prototype #b78379 */
+  font-size: 10px;
+  letter-spacing: 1.9px;
+  text-transform: uppercase;
+}
+
+.megaClose {
+  width: 28px;
+  height: 28px;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: transparent;
+  color: inherit;
+  font-size: 19px;
+  text-align: center;
+  cursor: pointer;
+}
+
+.toolsPanel {
+  position: fixed;
+  z-index: 100;
+  width: 244px;
+  padding: 9px;
+  border: 1px solid #e9e2da;
+  border-radius: 13px;
+  background: var(--gn-paper);
+  box-shadow: 0 14px 35px #372d2524;
+}
+
+.toolsPanel[hidden] {
+  display: none;
+}
+
+.toolsList {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.toolsList .link,
+.toolsAll {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 11px 10px;
+  border-radius: 8px;
+  color: #315a48;
+  text-decoration: none;
+  white-space: normal;
+}
+
+.toolsList .link:hover,
+.toolsAll:hover {
+  background: #f1f5ee;
+}
+
+.icon {
+  display: grid;
+  flex: none;
+  place-items: center;
+  width: 34px;
+  height: 34px;
+  border-radius: 9px;
+  background: #edf1e9;
+  font-size: 18px;
+}
+
+.toolsList .text {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.toolsList strong {
+  font: 600 13px var(--font-sans);
+}
+
+.toolsList small {
+  color: #7f726a; /* contrast: prototype #96877d */
+  font: 400 11px var(--font-sans);
+}
+
+.toolsAll {
+  margin-top: 5px;
+  padding: 12px 10px 6px;
+  border-top: 1px solid #eee8e1;
+  border-radius: 0;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+/* Below the header's own bottom edge (the sticky header is the containing block), so the panel never covers
+   the Explore button. The prototype fixes it at 118/125px, which puts it off-screen on phones (docs/09). */
+@media (max-width: 1100px) {
+  .megaPanel {
+    top: 100%;
+    max-height: 70vh;
+  }
+}
+
+@media (max-width: 700px) {
+  .megaPanel {
+    max-height: 65vh;
+    padding: 12px 4% 14px;
+  }
+}

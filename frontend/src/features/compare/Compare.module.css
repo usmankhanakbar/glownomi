@@ -1,0 +1,194 @@
+.page {
+  display: grid;
+  gap: var(--space-6);
+  padding: var(--space-6) var(--page-inline) var(--space-12);
+}
+
+.header {
+  display: grid;
+  gap: var(--space-3);
+}
+
+.header p {
+  margin: 0;
+}
+
+.eyebrow {
+  color: var(--color-text-muted);
+  font-size: var(--text-sm);
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.title {
+  margin: 0;
+  font-size: var(--text-display);
+  overflow-wrap: anywhere;
+}
+
+.panel {
+  display: grid;
+  gap: var(--space-4);
+  min-width: 0;
+  padding: var(--space-4);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  background: var(--color-surface);
+}
+
+.panelTitle {
+  margin: 0;
+  font-size: 1.375rem;
+}
+
+.small,
+.note {
+  margin: 0;
+  color: var(--color-text-muted);
+  font-size: var(--text-sm);
+}
+
+.slots,
+.results,
+.links {
+  display: grid;
+  gap: var(--space-2);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+/* Two choice slots side by side when there is room; stacked on narrow screens. */
+.slots {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr));
+}
+
+.slot,
+.result {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-2) var(--space-3);
+  min-width: 0;
+  padding: var(--space-3);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  background: var(--color-bg);
+  overflow-wrap: anywhere;
+}
+
+.slot[data-empty] {
+  border-style: dashed;
+  border-color: var(--color-text-muted);
+}
+
+.slotText {
+  display: grid;
+  gap: var(--space-1);
+  min-width: 0;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+}
+
+.name {
+  font-weight: 600;
+}
+
+.status {
+  min-height: 1.5em;
+  margin: 0;
+  font-weight: 600;
+}
+
+/* A choice that can't be added yet stays focusable, so selecting it can explain why. */
+.unavailable {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.buttonLink {
+  justify-self: start;
+  text-decoration: none;
+}
+
+.pair {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-4);
+}
+
+.card {
+  display: grid;
+  align-content: start;
+  gap: var(--space-2);
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.card p {
+  margin: 0;
+}
+
+.media {
+  max-width: 10rem;
+}
+
+.columns {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr));
+  gap: var(--space-4) var(--space-6);
+}
+
+.columns > section {
+  display: grid;
+  align-content: start;
+  gap: var(--space-2);
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.columns h3 {
+  margin: 0;
+  font-size: var(--text-lg);
+}
+
+.list {
+  margin: 0;
+  padding-left: 1.25rem;
+}
+
+.table {
+  width: 100%;
+  table-layout: fixed;
+  border-collapse: collapse;
+  overflow-wrap: anywhere;
+}
+
+.table caption {
+  margin-bottom: var(--space-2);
+  text-align: left;
+}
+
+.table th,
+.table td {
+  padding: var(--space-2);
+  border-bottom: 1px solid var(--color-border);
+  text-align: left;
+  vertical-align: top;
+}
+
+.links li {
+  display: grid;
+  gap: var(--space-1);
+  overflow-wrap: anywhere;
+}
+
+.links a[aria-current="page"] {
+  font-weight: 700;
+}

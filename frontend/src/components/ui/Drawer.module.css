@@ -1,0 +1,61 @@
+/* Ported from the prototype product-page.css (.pdp-ingredient-dialog, .pdp-detail-head, .pdp-detail-scroll). */
+.drawer {
+  width: min(550px, 100vw);
+  max-width: 100vw;
+  height: 100dvh;
+  max-height: 100dvh;
+  margin: 0 0 0 auto;
+  padding: 0;
+  overflow: auto;
+  border: 0;
+  background: #fff;
+  color: #302c29;
+  box-shadow: -12px 0 40px #241b1730;
+}
+
+.drawer::backdrop {
+  background: #241f1d73;
+}
+
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  display: flex;
+  align-items: start;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 22px 24px;
+  border-bottom: 1px solid #e8e0d9;
+  background: #fff;
+}
+
+.eyebrow {
+  color: #8f6d66; /* contrast: prototype #9b7471 */
+  font-size: 10px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.title {
+  margin: 6px 0 0;
+  font: 600 24px var(--font-sans);
+  letter-spacing: -0.5px;
+}
+
+.close {
+  padding: 1px 6px;
+  border: 0;
+  background: none;
+  color: #302c29;
+  font-size: 28px;
+  line-height: 28px;
+  cursor: pointer;
+}
+
+.body {
+  padding: 20px 24px 32px;
+  color: #6e625b;
+  font-size: 13px;
+  line-height: 1.6;
+}

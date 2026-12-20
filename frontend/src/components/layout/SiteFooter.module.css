@@ -1,0 +1,146 @@
+/* Ported from the prototype's style.css footer rules. */
+.footer {
+  display: grid;
+  grid-template-columns: 2fr repeat(3, 1fr);
+  gap: 30px;
+  padding: 55px 7% 25px;
+  background: var(--gn-footer);
+  color: #e6eee7;
+}
+
+.brand,
+.column {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.column h2 {
+  margin: 0 0 8px;
+  font: 700 10px var(--font-sans);
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+}
+
+.column a,
+.brand p {
+  color: #cfddd0;
+  font-size: 12px;
+  text-decoration: none;
+}
+
+.column a:hover {
+  text-decoration: underline;
+}
+
+.brand p {
+  margin: 12px 0;
+}
+
+.brand small {
+  color: #a6bfb0; /* contrast: prototype #9fbaaa */
+  font-size: 9px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.logo {
+  padding: 6px 10px;
+  border-radius: 5px;
+  background: #fdfbf7;
+}
+
+.logoImage {
+  width: 160px;
+}
+
+.bottom {
+  grid-column: 1 / -1;
+  margin: 20px 0 0;
+  padding-top: 20px;
+  border-top: 1px solid #ffffff30;
+  color: #aac1af;
+  font-size: 10px;
+}
+
+.bottom span {
+  float: right;
+}
+
+@media (max-width: 700px) {
+  .footer {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .brand {
+    grid-column: 1 / -1;
+  }
+
+  .bottom span {
+    display: block;
+    float: none;
+    margin-top: 8px;
+  }
+}
+
+/* Privacy and Affiliate disclosure: footer buttons that look like the links (prototype footer button rule) */
+.infoButton {
+  padding: 0;
+  border: 0;
+  background: none;
+  color: #cfddd0;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.infoButton:hover {
+  text-decoration: underline;
+}
+
+/* Prototype dialog, .modal-head and dialog h2/p rules */
+.dialog {
+  width: min(520px, calc(100% - 30px));
+  padding: 28px;
+  border: 0;
+  border-radius: 10px;
+  color: var(--gn-ink);
+  box-shadow: 0 20px 70px #203e3040;
+}
+
+.dialog::backdrop {
+  background: #1c3428a8;
+}
+
+.dialogHead {
+  display: flex;
+  justify-content: space-between;
+}
+
+.dialogHead span {
+  color: #8c6b64;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+.dialogHead button {
+  border: 0;
+  background: none;
+  color: #698072;
+  font-size: 26px;
+  cursor: pointer;
+}
+
+.dialog h2 {
+  margin: 12px 0;
+  font: 500 30px / 1.15 var(--font-serif);
+  letter-spacing: -0.5px;
+}
+
+.dialog p {
+  color: #67776d;
+  font-size: 13px;
+  line-height: 1.6;
+}

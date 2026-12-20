@@ -1,0 +1,269 @@
+/* Ported from the prototype product-page.css (.pd-wrap, .pd-crumb, .pd-alert, .pd-hero, .pd-inline-tab-row,
+   .pdp-related). Colours marked "contrast" are the nearest shade reaching 4.6:1. */
+.page {
+  padding: 24px 5% 60px;
+  background: #fbf9f6;
+  color: #302c29;
+}
+
+.crumb {
+  display: flex;
+  align-items: center;
+  gap: 26px;
+  margin: 0 0 16px;
+  color: #7a7067; /* contrast: prototype #80756c */
+  font-size: 13px;
+}
+
+.crumb a {
+  color: #775355;
+  font-size: 12px;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.alert {
+  margin: 0;
+  padding: 10px 14px;
+  border-radius: 5px;
+  background: #f0e8df;
+  color: #675c53;
+  font-size: 13px;
+}
+
+.alert span {
+  margin-right: 8px;
+}
+
+.hero {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: start;
+  gap: 40px;
+  padding: 24px 0 18px;
+}
+
+.note {
+  margin: 12px 0;
+  color: #797069; /* contrast: prototype #817870 */
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+.tabRow {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin: 10px 0 14px;
+  border-bottom: 1px solid #e7ded7;
+}
+
+.tabList {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.tab {
+  padding: 12px 0;
+  border: 0;
+  border-bottom: 2px solid transparent;
+  background: none;
+  color: #796b62;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.tab[aria-selected="true"] {
+  border-bottom-color: #98706e;
+  color: #694a4b;
+}
+
+.links {
+  display: flex;
+  gap: 7px;
+}
+
+.links a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 3px;
+  padding: 9px;
+  border: 1px solid transparent;
+  border-radius: 24px;
+  background: #f1eeea;
+  color: #775355;
+  font-size: 11px;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.tabPanel:focus-visible {
+  outline-offset: 4px;
+}
+
+.panelEyebrow {
+  margin: 0;
+  color: #8c6966; /* contrast: prototype #9b7471 */
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+.panelTitle {
+  margin: 0 0 12px;
+  font: 600 23px var(--font-sans);
+  letter-spacing: -0.5px;
+}
+
+.facts {
+  margin: 0;
+}
+
+.facts div {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 12px 0;
+  border-bottom: 1px solid #e8e0d9;
+  font-size: 13px;
+}
+
+.facts dt {
+  font-weight: 700;
+}
+
+.facts dd {
+  margin: 0;
+}
+
+.list {
+  margin: 0 0 12px;
+  padding-left: 18px;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.preview {
+  display: grid;
+  justify-items: start;
+  gap: 8px;
+  padding: 12px;
+  border-radius: 8px;
+  background: #f6efe9;
+  font-size: 13px;
+}
+
+.preview p {
+  margin: 0;
+}
+
+.footnote {
+  margin: 24px 0 0;
+  padding-top: 18px;
+  border-top: 1px solid #e7ded7;
+  color: #797069;
+  font-size: 13px;
+}
+
+.related {
+  padding: 30px 0 20px;
+  border-top: 1px solid #e7ded7;
+}
+
+.related h2 {
+  margin: 0 0 12px;
+  font: 600 23px var(--font-sans);
+  letter-spacing: -0.5px;
+}
+
+.relatedNote {
+  margin: 13px 0;
+  color: #7a7067; /* contrast: prototype #85796f */
+  font-size: 13px;
+}
+
+.relatedGrid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 18px;
+  margin: 20px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.relatedGrid article {
+  height: 100%;
+  padding: 12px;
+  border: 1px solid #eee4dd;
+  background: #fff;
+}
+
+.relatedGrid small,
+.relatedGrid b {
+  display: block;
+  margin: 10px 0;
+  font-size: 12px;
+}
+
+.relatedGrid small {
+  color: #7e726b; /* contrast: prototype #887b73 */
+}
+
+.relatedGrid a {
+  display: block;
+  padding: 9px;
+  border: 1px solid #ded4cc;
+  border-radius: 20px;
+  color: #775355;
+  font-size: 12px;
+  text-align: center;
+  text-decoration: none;
+}
+
+/* Prototype breakpoints: the intro column stacks its tab row at 1100px and below; the page goes to one
+   column, with two related cards per row, on phones. */
+@media (max-width: 1100px) {
+  .crumb {
+    padding-top: 8px;
+  }
+
+  .tabRow {
+    flex-direction: column;
+    align-items: flex-start;
+    padding-bottom: 10px;
+  }
+
+  .links {
+    align-self: flex-end;
+  }
+}
+
+@media (max-width: 700px) {
+  .page {
+    padding: 20px 5% 50px;
+  }
+
+  .crumb {
+    gap: 23px;
+  }
+
+  .links {
+    align-self: flex-start;
+  }
+
+  .hero {
+    grid-template-columns: 1fr;
+    gap: 18px;
+    padding: 18px 0;
+  }
+
+  .relatedGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}

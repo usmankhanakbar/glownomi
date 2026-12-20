@@ -1,0 +1,611 @@
+{
+  "brands": [
+    {
+      "id": "morrow-skin",
+      "name": "Morrow Skin"
+    },
+    {
+      "id": "kindred-botanics",
+      "name": "Kindred Botanics"
+    },
+    {
+      "id": "luma-lab",
+      "name": "Luma Lab"
+    },
+    {
+      "id": "still-and-sun",
+      "name": "Still & Sun"
+    }
+  ],
+  "categories": [
+    {
+      "id": "cleanser",
+      "name": "Cleanser"
+    },
+    {
+      "id": "moisturizer",
+      "name": "Moisturizer"
+    },
+    {
+      "id": "serum",
+      "name": "Serum"
+    },
+    {
+      "id": "sunscreen",
+      "name": "Sunscreen"
+    },
+    {
+      "id": "mask",
+      "name": "Mask"
+    }
+  ],
+  "concerns": [
+    {
+      "id": "dryness",
+      "label": "Dryness"
+    },
+    {
+      "id": "oiliness",
+      "label": "Oiliness"
+    },
+    {
+      "id": "acne-breakouts",
+      "label": "Acne & breakouts"
+    },
+    {
+      "id": "sensitivity",
+      "label": "Sensitive skin"
+    },
+    {
+      "id": "dark-spots",
+      "label": "Dark spots"
+    },
+    {
+      "id": "dullness",
+      "label": "Dullness"
+    }
+  ],
+  "ingredients": [
+    {
+      "id": "water",
+      "name": "Water",
+      "mockRole": "Solvent"
+    },
+    {
+      "id": "glycerin",
+      "name": "Glycerin",
+      "mockRole": "Humectant"
+    },
+    {
+      "id": "panthenol",
+      "name": "Panthenol",
+      "mockRole": "Conditioning agent"
+    },
+    {
+      "id": "ceramide-np",
+      "name": "Ceramide NP",
+      "mockRole": "Skin-conditioning lipid"
+    },
+    {
+      "id": "niacinamide",
+      "name": "Niacinamide",
+      "mockRole": "Vitamin B3 form"
+    },
+    {
+      "id": "sodium-hyaluronate",
+      "name": "Sodium Hyaluronate",
+      "mockRole": "Humectant"
+    },
+    {
+      "id": "kaolin",
+      "name": "Kaolin",
+      "mockRole": "Clay"
+    },
+    {
+      "id": "squalane",
+      "name": "Squalane",
+      "mockRole": "Emollient"
+    }
+  ],
+  "products": [
+    {
+      "id": "cloud-comfort",
+      "slug": "cloud-comfort-cleanser",
+      "brandId": "morrow-skin",
+      "name": "Cloud Comfort Cleanser",
+      "categoryId": "cleanser",
+      "summary": "A creamy, gentle-feeling cleanser for an everyday routine.",
+      "image": {
+        "kind": "illustration",
+        "shape": "tube",
+        "tone": "#e9e4d9"
+      },
+      "ingredients": {
+        "completeness": "partial",
+        "ids": [
+          "water",
+          "glycerin",
+          "panthenol"
+        ]
+      },
+      "skinTypes": [
+        "dry",
+        "normal"
+      ],
+      "concerns": [
+        "dryness"
+      ],
+      "price": {
+        "amount": 14,
+        "currency": "USD",
+        "isMock": true
+      },
+      "rating": {
+        "value": 4.5,
+        "count": 38,
+        "isMock": true
+      },
+      "mockBenefits": [
+        "Creamy texture",
+        "Rinses off easily"
+      ],
+      "mockConcerns": [],
+      "tags": [
+        "cream",
+        "daily"
+      ]
+    },
+    {
+      "id": "daily-dew",
+      "slug": "daily-dew-moisturizer",
+      "brandId": "kindred-botanics",
+      "name": "Daily Dew Moisturizer",
+      "categoryId": "moisturizer",
+      "summary": "A lightweight cream in an illustrative moisturizing routine.",
+      "image": {
+        "kind": "illustration",
+        "shape": "jar",
+        "tone": "#e8d5cc"
+      },
+      "additionalImages": [
+        {
+          "kind": "illustration",
+          "shape": "jar",
+          "tone": "#e8d5cc",
+          "view": "back"
+        },
+        {
+          "kind": "illustration",
+          "shape": "jar",
+          "tone": "#e8d5cc",
+          "view": "texture"
+        }
+      ],
+      "ingredients": {
+        "completeness": "partial",
+        "ids": [
+          "water",
+          "glycerin",
+          "ceramide-np"
+        ]
+      },
+      "skinTypes": [
+        "dry"
+      ],
+      "concerns": [
+        "dryness"
+      ],
+      "price": {
+        "amount": 24,
+        "currency": "USD",
+        "isMock": true
+      },
+      "rating": {
+        "value": 4.6,
+        "count": 128,
+        "isMock": true
+      },
+      "mockBenefits": [
+        "Lightweight cream texture"
+      ],
+      "mockConcerns": [],
+      "tags": [
+        "cream",
+        "daily"
+      ]
+    },
+    {
+      "id": "balance-serum",
+      "slug": "balance-serum",
+      "brandId": "luma-lab",
+      "name": "Balance Serum",
+      "categoryId": "serum",
+      "summary": "A simple example serum with a lightweight texture.",
+      "image": {
+        "kind": "illustration",
+        "shape": "bottle",
+        "tone": "#dbe5db"
+      },
+      "additionalImages": [
+        {
+          "kind": "illustration",
+          "shape": "bottle",
+          "tone": "#dbe5db",
+          "view": "back"
+        },
+        {
+          "kind": "illustration",
+          "shape": "bottle",
+          "tone": "#dbe5db",
+          "view": "texture"
+        }
+      ],
+      "ingredients": {
+        "completeness": "partial",
+        "ids": [
+          "water",
+          "niacinamide",
+          "glycerin"
+        ]
+      },
+      "skinTypes": [
+        "oily",
+        "combination"
+      ],
+      "concerns": [
+        "acne-breakouts",
+        "oiliness"
+      ],
+      "price": {
+        "amount": 28,
+        "currency": "USD",
+        "isMock": true
+      },
+      "rating": {
+        "value": 4.3,
+        "count": 61,
+        "isMock": true
+      },
+      "mockBenefits": [
+        "Lightweight, fast-absorbing feel"
+      ],
+      "mockConcerns": [],
+      "tags": [
+        "serum",
+        "daily"
+      ]
+    },
+    {
+      "id": "everyday-mineral-spf",
+      "slug": "everyday-mineral-spf",
+      "brandId": "still-and-sun",
+      "name": "Everyday Mineral SPF",
+      "categoryId": "sunscreen",
+      "summary": "An example sunscreen product; its complete formula is unavailable.",
+      "image": {
+        "kind": "illustration",
+        "shape": "tube",
+        "tone": "#f2ddc9"
+      },
+      "ingredients": {
+        "completeness": "unknown",
+        "ids": []
+      },
+      "skinTypes": [
+        "sensitive",
+        "normal"
+      ],
+      "concerns": [
+        "sensitivity"
+      ],
+      "price": {
+        "amount": 32,
+        "currency": "USD",
+        "isMock": true
+      },
+      "rating": null,
+      "mockBenefits": [
+        "Daytime routine step"
+      ],
+      "mockConcerns": [],
+      "tags": [
+        "sunscreen",
+        "morning"
+      ]
+    },
+    {
+      "id": "evening-glow",
+      "slug": "evening-glow-serum",
+      "brandId": "morrow-skin",
+      "name": "Evening Glow Serum",
+      "categoryId": "serum",
+      "summary": "An illustrative serum for exploring an evening routine.",
+      "image": {
+        "kind": "illustration",
+        "shape": "bottle",
+        "tone": "#ead8d1"
+      },
+      "ingredients": {
+        "completeness": "partial",
+        "ids": [
+          "water",
+          "glycerin",
+          "niacinamide"
+        ]
+      },
+      "skinTypes": [
+        "combination",
+        "normal"
+      ],
+      "concerns": [
+        "dark-spots",
+        "dullness"
+      ],
+      "price": {
+        "amount": 36,
+        "currency": "USD",
+        "isMock": true
+      },
+      "rating": {
+        "value": 4.4,
+        "count": 44,
+        "isMock": true
+      },
+      "mockBenefits": [
+        "Silky serum texture"
+      ],
+      "mockConcerns": [],
+      "tags": [
+        "serum",
+        "evening"
+      ]
+    },
+    {
+      "id": "soft-reset",
+      "slug": "soft-reset-cleanser",
+      "brandId": "kindred-botanics",
+      "name": "Soft Reset Cleanser",
+      "categoryId": "cleanser",
+      "summary": "A sample cleanser with a simple, fresh feel.",
+      "image": {
+        "kind": "illustration",
+        "shape": "bottle",
+        "tone": "#e3e2d8"
+      },
+      "ingredients": {
+        "completeness": "partial",
+        "ids": [
+          "water",
+          "glycerin",
+          "panthenol"
+        ]
+      },
+      "skinTypes": [
+        "sensitive"
+      ],
+      "concerns": [
+        "sensitivity"
+      ],
+      "price": {
+        "amount": 19,
+        "currency": "USD",
+        "isMock": true
+      },
+      "rating": {
+        "value": 4.2,
+        "count": 23,
+        "isMock": true
+      },
+      "mockBenefits": [
+        "Fresh gel feel"
+      ],
+      "mockConcerns": [],
+      "tags": [
+        "gel",
+        "daily"
+      ]
+    },
+    {
+      "id": "quiet-clay",
+      "slug": "quiet-clay-mask",
+      "brandId": "luma-lab",
+      "name": "Quiet Clay Mask",
+      "categoryId": "mask",
+      "summary": "An example clay mask for an occasional routine step.",
+      "image": {
+        "kind": "illustration",
+        "shape": "jar",
+        "tone": "#dcd6cb"
+      },
+      "ingredients": {
+        "completeness": "partial",
+        "ids": [
+          "kaolin",
+          "water",
+          "glycerin"
+        ]
+      },
+      "skinTypes": [
+        "oily",
+        "combination"
+      ],
+      "concerns": [
+        "oiliness",
+        "acne-breakouts"
+      ],
+      "price": {
+        "amount": 22,
+        "currency": "USD",
+        "isMock": true
+      },
+      "rating": null,
+      "mockBenefits": [
+        "Smooth clay texture"
+      ],
+      "mockConcerns": [],
+      "tags": [
+        "mask",
+        "weekly"
+      ]
+    },
+    {
+      "id": "overnight-cushion",
+      "slug": "overnight-cushion-mask",
+      "brandId": "kindred-botanics",
+      "name": "Overnight Cushion Mask",
+      "categoryId": "mask",
+      "summary": "An illustrative leave-on mask for evening routines.",
+      "image": {
+        "kind": "illustration",
+        "shape": "jar",
+        "tone": "#e6dde8"
+      },
+      "ingredients": {
+        "completeness": "partial",
+        "ids": [
+          "water",
+          "glycerin",
+          "sodium-hyaluronate"
+        ]
+      },
+      "skinTypes": [
+        "dry",
+        "normal"
+      ],
+      "concerns": [
+        "dryness",
+        "dullness"
+      ],
+      "price": {
+        "amount": 26,
+        "currency": "USD",
+        "isMock": true
+      },
+      "rating": {
+        "value": 4.7,
+        "count": 15,
+        "isMock": true
+      },
+      "mockBenefits": [
+        "Cushiony gel-cream texture"
+      ],
+      "mockConcerns": [],
+      "tags": [
+        "mask",
+        "evening"
+      ]
+    },
+    {
+      "id": "featherlight-gel",
+      "slug": "featherlight-oil-balancing-gel-moisturizer",
+      "brandId": "luma-lab",
+      "name": "Featherlight Oil-Balancing Gel Moisturizer",
+      "categoryId": "moisturizer",
+      "summary": "A fictional gel moisturizer with a light feel.",
+      "image": {
+        "kind": "illustration",
+        "shape": "pump",
+        "tone": "#d8e4e1"
+      },
+      "additionalImages": [
+        {
+          "kind": "illustration",
+          "shape": "pump",
+          "tone": "#d8e4e1",
+          "view": "back"
+        }
+      ],
+      "ingredients": {
+        "completeness": "partial",
+        "ids": [
+          "water",
+          "glycerin",
+          "squalane"
+        ]
+      },
+      "skinTypes": [
+        "oily",
+        "combination"
+      ],
+      "concerns": [
+        "oiliness"
+      ],
+      "price": {
+        "amount": 21,
+        "currency": "USD",
+        "isMock": true
+      },
+      "rating": {
+        "value": 4.1,
+        "count": 9,
+        "isMock": true
+      },
+      "mockBenefits": [
+        "Light gel texture"
+      ],
+      "mockConcerns": [],
+      "tags": [
+        "gel",
+        "daily"
+      ]
+    },
+    {
+      "id": "calm-barrier",
+      "slug": "calm-barrier-balm",
+      "brandId": "morrow-skin",
+      "name": "Calm Barrier Balm",
+      "categoryId": "moisturizer",
+      "summary": "A rich balm example. Some details for this fictional product are not available.",
+      "image": null,
+      "ingredients": {
+        "completeness": "partial",
+        "ids": [
+          "squalane",
+          "ceramide-np"
+        ]
+      },
+      "skinTypes": [
+        "dry",
+        "sensitive"
+      ],
+      "concerns": [
+        "dryness",
+        "sensitivity"
+      ],
+      "price": null,
+      "rating": null,
+      "mockBenefits": [],
+      "mockConcerns": [],
+      "tags": [
+        "balm"
+      ]
+    }
+  ],
+  "curatedComparisons": [
+    {
+      "firstId": "daily-dew",
+      "secondId": "featherlight-gel",
+      "title": "Cream or gel moisturizer"
+    },
+    {
+      "firstId": "balance-serum",
+      "secondId": "evening-glow",
+      "title": "Two example serums"
+    },
+    {
+      "firstId": "cloud-comfort",
+      "secondId": "soft-reset",
+      "title": "Two everyday cleansers"
+    },
+    {
+      "firstId": "quiet-clay",
+      "secondId": "overnight-cushion",
+      "title": "Clay or leave-on mask"
+    },
+    {
+      "firstId": "daily-dew",
+      "secondId": "everyday-mineral-spf",
+      "title": "A partial ingredient list beside an unavailable one"
+    }
+  ]
+}

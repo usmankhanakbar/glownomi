@@ -1,0 +1,69 @@
+/*
+ * GlowNomi design tokens (Phase 0).
+ * Palette, radii, shadow and page width come from reference-prototype/style.css.
+ * The page body uses the prototype's 15px; the --text-* sizes below remain for screens not yet matched to it.
+ */
+:root {
+  /* Reference palette (style.css :root) */
+  --gn-ink: #29493d;
+  --gn-muted: #718277;
+  --gn-rose: #b77e78;
+  --gn-cream: #fbf8f3;
+  --gn-line: #e4e8df;
+  --gn-sage: #e7eee5;
+
+  /* Semantic colours */
+  --color-bg: var(--gn-cream);
+  --color-surface: #ffffff;
+  --color-subtle: var(--gn-sage);
+  --color-border: var(--gn-line);
+  --color-text: var(--gn-ink);
+  /* --gn-muted is 3.8:1 on cream; this darker shade is 5.3:1 on cream and 4.8:1 on sage, so small text passes WCAG AA. */
+  --color-text-muted: #5c6b62;
+  --color-accent: var(--gn-rose);
+  --color-focus: var(--gn-ink);
+  --color-danger: #8f3b33; /* 6.9:1 on cream; white text on it is 7.4:1 */
+  --color-on-danger: #ffffff;
+
+  /* Status message backgrounds: ink text is above 8:1 on each */
+  --color-success-bg: #e3efe6;
+  --color-success-border: #6f987a;
+  --color-warning-bg: #fbf0dc;
+  --color-warning-border: #c9a15a;
+  --color-error-bg: #f8e6e3;
+  --color-error-border: #b9706a;
+
+  /* More reference colours (style.css) */
+  --gn-forest: #315848;
+  --gn-paper: #fffefa;
+  --gn-footer: #2c5040;
+
+  /* Type: the prototype's DM Sans and Playfair Display, loaded by next/font in app/layout.tsx */
+  --font-sans: var(--font-dm-sans), sans-serif;
+  --font-serif: var(--font-playfair), serif;
+  --text-sm: 0.875rem;
+  --text-base: 1rem;
+  --text-lg: 1.125rem;
+  --text-display: clamp(2rem, 1.4rem + 2.6vw, 3rem);
+
+  /* Space */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+  --space-12: 3rem;
+
+  /* Shape and depth */
+  --radius-sm: 6px;
+  --radius-md: 12px;
+  --radius-lg: 20px;
+  --shadow-floating: 0 22px 40px #20372c20;
+
+  /* Layout */
+  --page-max: 930px;
+  --gutter: clamp(1rem, 4vw, 2rem);
+  --page-inline: max(var(--gutter), calc((100% - var(--page-max)) / 2));
+  --tap-target: 44px;
+}

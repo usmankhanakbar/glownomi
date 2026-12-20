@@ -1,0 +1,38 @@
+.page {
+  padding: var(--space-12) var(--page-inline);
+}
+
+.eyebrow {
+  margin: 0 0 var(--space-2);
+  color: var(--color-text-muted);
+  font-size: var(--text-sm);
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.title {
+  max-width: 22ch;
+  margin: 0;
+  font-size: var(--text-display);
+}
+
+.body {
+  max-width: 60ch;
+  margin-top: var(--space-4);
+  font-size: var(--text-lg);
+}
+
+.body p {
+  margin: 0 0 var(--space-3);
+}
+
+.status {
+  display: inline-block;
+  margin: var(--space-4) 0 0;
+  padding: var(--space-2) var(--space-4);
+  border: 1px dashed var(--color-accent);
+  border-radius: var(--radius-lg);
+  background: var(--color-surface);
+  font-size: var(--text-sm);
+}

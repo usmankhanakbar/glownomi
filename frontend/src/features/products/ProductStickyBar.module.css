@@ -1,0 +1,135 @@
+/* Ported from the prototype product-page.css (.pd-sticky, .pd-sticky-summary, .pd-sticky-actions, .pd-nav). */
+.bar {
+  position: sticky;
+  top: var(--header-offset, 76px);
+  z-index: 4;
+  background: #fbf9f6;
+}
+
+.compact {
+  box-shadow: 0 2px 8px #51463d0d;
+}
+
+.summary {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 10px 0;
+  border-bottom: 1px solid #e7dfd8;
+}
+
+.art {
+  display: grid;
+  flex: none;
+  place-items: center;
+  width: 48px;
+  height: 48px;
+  color: #9b7471;
+  font-size: 20px;
+}
+
+.text {
+  min-width: 0;
+}
+
+.text b,
+.text small {
+  display: block;
+}
+
+.text b {
+  font-size: 15px;
+}
+
+.text small {
+  color: #7c6f66; /* contrast: prototype #82746b */
+  font-size: 11px;
+  line-height: 1.5;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 7px;
+  margin-left: auto;
+}
+
+.actions button {
+  padding: 9px 13px;
+  border: 0;
+  border-radius: 22px;
+  background: #f0ece8;
+  color: #514943;
+  font: 600 12px var(--font-sans);
+  cursor: pointer;
+}
+
+.actions button:last-child {
+  background: #344e3f;
+  color: #fff;
+}
+
+.nav {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+  padding: 14px 0;
+  overflow-x: auto;
+  border-bottom: 1px solid #e6ded7;
+}
+
+.nav button {
+  display: inline-block;
+  padding: 0 0 5px;
+  border: 0;
+  border-bottom: 2px solid transparent;
+  background: none;
+  color: #796b62;
+  font: 600 13px var(--font-sans);
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+.nav button[aria-current="true"] {
+  border-bottom-color: #98706e;
+  color: #694a4b;
+}
+
+@media (max-width: 750px) {
+  .summary {
+    flex-wrap: wrap;
+    padding: 8px 0;
+  }
+
+  .art {
+    width: 38px;
+    height: 38px;
+  }
+
+  .text {
+    flex: 1;
+  }
+
+  .text b {
+    font-size: 13px;
+  }
+
+  .text small {
+    font-size: 10px;
+  }
+
+  .actions {
+    gap: 4px;
+    margin-left: 0;
+  }
+
+  .actions button {
+    padding: 7px 8px;
+    font-size: 10px;
+  }
+
+  .nav {
+    gap: 20px;
+  }
+}
